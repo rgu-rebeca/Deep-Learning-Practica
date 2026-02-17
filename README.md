@@ -19,7 +19,6 @@ El proyecto cubre el pipeline completo:
 - Análisis de errores  
 - Comparación de experimentos  
 
----
 
 ## 📂 Descripción del Dataset
 
